@@ -1,462 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-      <title>Afin T Sony</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-  
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-  <link rel="icon" type="image/png" href="assets/img/favicon.png">
-    
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="https://kit.fontawesome.com/f6b1fc94d8.css" crossorigin="anonymous">
-   <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Afin v.1.0.0
-  * Author: Afin_qwert
-  ======================================================== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Afin T Sony | Designer and Front-End Developer</title>
+<meta name="claude:search" content="Personal portfolio of Afin T Sony, a B.Tech computer science student and freelance graphic designer from Kerala. A dark, animated one-page site with an interactive dot grid, project list from GitHub, skills, education and the Forti ecosystem of ideas. Similar to a developer or designer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    
-      <!-- ======= Header ======= -->
-  <header id="header" class="fixed-top">
-    <div class="container d-flex align-items-center justify-content-between">
+<div id="bar"></div>
+<header>
+<a class="logo" href="#hero">Afin<i>.</i></a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#forti">Forti</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#path">Education</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="hero" aria-label="Introduction">
+<canvas id="grid" aria-hidden="true"></canvas>
+<div class="hin">
+<p class="avail"><i></i>B.Tech CSE student, now in semester 6</p>
+<h1 class="name" aria-label="Afin T Sony"><span aria-hidden="true" class="w1"><b style="--i:0">A</b><b style="--i:1">f</b><b style="--i:2">i</b><b style="--i:3">n</b></span><br><span aria-hidden="true" class="w2"><b style="--i:4">T</b></span> <span aria-hidden="true" class="w2"><b style="--i:5">S</b><b style="--i:6">o</b><b style="--i:7">n</b><b style="--i:8">y</b></span></h1>
+<p class="role">I’m a <em id="rot">graphic designer</em><span class="caret"></span></p>
+<p class="lede">B.Tech computer science student in Kerala. I design posters, logos and interfaces, then build them with HTML, CSS and JavaScript. Move your cursor over the grid.</p>
+<div class="btns"><a class="btn" href="#work">See my projects</a><a class="btn o" href="#contact">Get in touch</a></div>
+</div>
+</section>
 
-      <h1 class="logo"><a href="index.html">Afin T Sony</a></h1>
-      <!-- Uncomment below if you prefer to use an image logo -->
-      <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+<section id="about">
+<h2>About me</h2>
+<div class="about">
+<div class="ph"><img src="assets/afin.jpg" alt="Portrait of Afin T Sony smiling" width="340" height="340"><span class="spin"></span><span class="tag2">Kottayam, Kerala</span></div>
+<div>
+<h3 class="stmt">I design it, <em>then I build it.</em></h3>
+<p>I’m a freelance graphic designer who studies computer science at AISAT, Kalamassery. I like the point where a design stops being a picture and starts working as a page, an app or a product.</p>
+<p>Clients bring me posters, logos and social media graphics. I turn their requirements into clear designs, revise them with feedback and deliver on time. On the code side I build responsive front ends and I’m growing in C++ and Python.</p>
+<p>Off screen I play volleyball for my college club, which is where I learned most of what I know about teamwork.</p>
+<div class="trio"><div><b>Design</b><span>Posters, logos, branding and social graphics in Photoshop.</span></div><div><b>Build</b><span>Responsive websites with HTML, CSS, JavaScript and Bootstrap.</span></div><div><b>Learn</b><span>C, C++, Python and Java, with a growing interest in AI.</span></div></div>
+<ul class="facts"><li>Manimala, Kottayam</li><li>English and Malayalam</li><li>Open to internships</li><li>Interested in AI and entrepreneurship</li></ul>
+</div>
+</div>
+</section>
 
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
-          <li><a class="nav-link scrollto" href="#about">About</a></li>
-          <li><a class="nav-link scrollto" href="#services">Services</a></li>
-          <li><a class="nav-link scrollto " href="#work">Work</a></li>
-          <li><a class="nav-link scrollto " href="resume.html">Resume</a></li>
-          <li><a class="nav-link scrollto" href="#track">Locate</a></li>
-          <li><button type="button" class="btn btn-outline-success"><a class="" href="contact.html">Contact</button></a></li>
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav><!-- .navbar -->
+<section id="forti">
+<h2>Forti, my ideas lab</h2>
+<p class="mute" style="max-width:56ch;margin-bottom:32px">Forti is the ecosystem I’m building around design, technology and security ideas. Pick a division to see what it is for.</p>
+<div class="forti">
+<div class="tabs" role="tablist" aria-label="Forti divisions" id="tabs"></div>
+<div class="pane" id="pane" role="tabpanel" aria-live="polite"></div>
+</div>
+</section>
 
-    </div>
-  </header><!-- End Header -->
+<section id="work">
+<h2>Projects</h2>
+<p class="mute" style="max-width:56ch;margin-bottom:32px">Source code for each one is on my GitHub.</p>
+<h3 class="sub">Individual projects</h3>
+<div class="rows">
+<a class="row" href="https://github.com/afintsony/afintsony.github.io"><h3>Portfolio website</h3><p>My first portfolio, built with HTML, CSS, JavaScript and Bootstrap on GitHub Pages.</p><span class="lang">HTML</span></a>
+<a class="row" data-go="Visit site" href="https://meet-forti.github.io"><h3>Forti ecosystem</h3><p>My ideas lab: design, tech, security, media and experimental divisions in one site.</p><span class="lang">Live site</span></a>
+<div class="row nl"><h3>Colorvision website</h3><p>A website for Colorvision, my family’s shop in Kanjirappally.</p><span class="wip">In progress</span></div>
+<div class="row nl"><h3>Gloria Expedition website</h3><p>A travel website project.</p><span class="wip">In progress</span></div>
+</div>
+<h3 class="sub">Group projects</h3>
+<div class="rows">
+<a class="row" href="https://github.com/afintsony/next-vision-bus"><h3>Next Vision Bus</h3><p>Bus booking and scheduling system, the “BusApp” featured on Forti Tech.</p><span class="lang">Java</span></a>
+<a class="row" href="https://github.com/afintsony/asthra-health"><h3>Asthra Health</h3><p>A health-focused project built in Python.</p><span class="lang">Python</span></a>
+<a class="row" href="https://github.com/afintsony/sih-problem"><h3>SIH problem</h3><p>A web prototype for a hackathon problem statement.</p><span class="lang">JavaScript</span></a>
+<a class="row" href="https://github.com/afintsony/ribes-project"><h3>Ribes project</h3><p>Low-level programming work written in assembly.</p><span class="lang">Assembly</span></a>
+</div>
+<p style="margin-top:24px"><a class="btn o" href="https://github.com/afintsony?tab=repositories">All repositories on GitHub</a></p>
+</section>
 
-  <!-- ======= Hero Section ======= -->
-  <div id="hero" class="hero route bg-image" style="background-image: url(assets/img/hero-bg.jpg)">
-    <div class="overlay-itro"></div>
-    <div class="hero-content display-table">
-      <div class="table-cell">
-        <div class="container text-white">
-          <div style="height: 22em;"></div>
-          <!--<p class="display-6 color-d">Hello, world!</p>-->
-          <h1 class="hero-title mb-4">I am Afin T Sony</h1>
-            
-                <h2 style="color: aliceblue;">
-                    <span class="text-slider-items" style="display: none;">
-                        I am a Graphic Designer, I am a Web Designer, I am a UI Desginer, I am a Photographer, I am a Freelancer</span>
-                    <strong class="text-slider"></strong>
-                </h2>
-        </div>
-      </div>
-    </div>
-  </div><!-- End Hero Section -->
-    
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about-mf sect-pt4 route mr-5 ml-5">
-      <div class="container-fluid">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="box-shadow-full">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="row">
-                    <div class="col-sm-6 col-md-5">
-                      <div class="about-img">
-                        <img src="assets/img/testimonial-2.jpeg" class="img-fluid rounded b-shadow-a" alt="">
-                      </div>
-                    </div>
-                    <div class="col-sm-6 col-md-7">
-                      <div class="about-info">
-                        <p><span class="title-s">Name: </span> <span>Afin T Sony</span></p>
-                        <p><span class="title-s">Profile: </span> <span>Web Desginer</span></p>
-                        <p><span class="title-s">Email: </span> <span>afintsony@gmail.com</span></p>
-                        <p><span class="title-s">Phone: </span> <span>+91 8089868938</span></p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="skill-mf">
-                    <p class="title-s">Skill</p>
-                    <span>HTML</span> <span class="pull-right">90%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>CSS3</span> <span class="pull-right">85%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>JAVASCRIPT</span> <span class="pull-right">60%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>PHOTOSHOP</span> <span class="pull-right">85%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>BOOTSTRAP</span> <span class="pull-right">75%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>Python</span> <span class="pull-right">45%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 45%" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>C++</span> <span class="pull-right">70%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6">
-                  <div class="about-me pt-4 pt-md-0">
-                    <div class="title-box-2">
-                      <h5 class="title-left">
-                        About me
-                      </h5>
-                    </div>
-                    <p class="lead">
-                      Hi there! I am a multi-talented freelancer with a passion for all things web design. 
-                      I specialize in Web Design, Graphic Design, UI/UX Design, Front-End Development, and Photography.
-                    </p>
-                    <p class="lead">
-                      I am proficient in HTML, CSS, JavaScript, and Bootstrap, and I use these skills to create stunning, 
-                      responsive websites that are both visually appealing and user-friendly. 
-                      I am also skilled in Adobe Photoshop, which allows me to create custom graphics and layouts for my clieny.
-                      I am also a skilled content writer with a keen eye for detail and a passion for storytelling. 
-                      I create engaging and informative content for websites, blogs, and social media platforms, working closely with my clients to 
-                       ensure their message is effectively conveyed.
-                    </p>
-                    <p class="lead">
-                      As a freelancer, I am committed to providing high-quality work and exceptional customer service. I am passionate about 
-                      helping my clients achieve their goals, and I pride myself on delivering projects that exceed their expectations.
-                    </p>
-                    <p class="lead">
-                      Thank you for taking the time to learn more about me. 
-                      I look forward to the opportunity to work with you and help bring your vision to life.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- End About Section -->
-    
-    
-      <!-- ======= Services Section ======= -->
-    <section id="services" class="services-mf route">
-      <div class="container-fluid bg-dark">
-        <div class="row">
-          <div class="col-sm-12 pt-3">
-            <div class="title-box text-center">
-              <h3 class="title-a text-white">
-                Services
-              </h3>
-              
-              <div class="line-mf bg-white"></div>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-md-4">
-            <div class="service-box" style="height: 90%;">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-person-bounding-box"></i></span>
-              </div>
-              <div class="service-content">
-                <h2 class="s-title">Graphic Design</h2>
-                <p class="s-description text-center">
-                  As a graphic designer, I specialize in creating visually striking designs using my expertise in software such as 
-                  Adobe Photoshop, Illustrator....... to effectively communicate my clients' brand and message.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4" >
-            <div class="service-box"style="height: 90%;">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-credit-card-2-front-fill"></i></span>
-              </div>
-              <div class="service-content">
-                <h2 class="s-title">UI Designing</h2>
-                <p class="s-description text-center">
-                  As a UI designer, I specialize in creating user-friendly and visually appealing interfaces for websites and mobile applications, 
-                  using my expertise in software such as Photoshop, Illustrator & Figma to provide a seamless user interfaces.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="service-box" style="height: 90%;">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-camera"></i></span>
-              </div>
-              <div class="service-content">
-                <h2 class="s-title">Photography</h2>
-                <p class="s-description text-center">
-                  As a photographer, I specialize in capturing beautiful moments and creating stunning visual content for my clients, 
-                  using my artistic skills and attention to detail to create high-quality images that convey my clients' message effectively.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="service-box" style="height: 90%;">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-display"></i></span>
-              </div>
-              <div class="service-content">
-                <h2 class="s-title">Web Design</h2>
-                <p class="s-description text-center">
-                  I specialize in creating visually appealing and user-friendly websites using my expertise in 
-                  HTML, CSS, JavaScript, and Bootstrap, working closely with clients to 
-                  create a design that aligns with their brand identity and communicates their message effectively.
-                </p>
-                
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="service-box" style="height: 90%;">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-phone-flip"></i></span>
-              </div>
-              <div class="service-content">
-                <h2 class="s-title">Responsive Design</h2>
-                <p class="s-description text-center">
-                  As a responsive web designer, I specialize in creating websites that adapt to any screen size, 
-                  using my knowledge of Bootstrap to create a seamless user experience across all devices.
-                </p>
-                
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="service-box" style="height: 90%;">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-journal-code"></i></span>
-              </div>
-              <div class="service-content">
-                <h2 class="s-title">Coding</h2>
-                <p class="s-description text-center">
-                  In C++, my coding skills showcase a strong grasp. 
-                  While my Python skills are still developing, my understanding of object-oriented programming shows promise, reflecting a dedicated effort towards mastering Python's OOP concepts.
+<section id="skills">
+<h2>Skills</h2>
+<div class="cols">
+<div class="box"><h3>Design</h3><ul class="chips"><li>Adobe Photoshop</li><li>Poster design</li><li>Logo design</li><li>Branding</li><li>UI design</li><li>Photography</li></ul></div>
+<div class="box"><h3>Web development</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>Responsive design</li><li>Web hosting</li></ul></div>
+<div class="box"><h3>Programming</h3><ul class="chips"><li>C</li><li>C++</li><li>Python</li><li>Java</li></ul></div>
+</div>
+</section>
 
+<section id="path">
+<h2>Experience and education</h2>
+<div class="edu">
+<article class="main"><span class="pill">Pursuing</span><h3 class="deg">B.Tech, Computer Science and Engineering</h3><p style="margin:0">AISAT, Kalamassery, Kerala. 2024 to 2028.</p>
+<div class="sem" role="img" aria-label="5 of 8 semesters complete, now in semester 6"><i class="d" style="--k:0"></i><i class="d" style="--k:1"></i><i class="d" style="--k:2"></i><i class="d" style="--k:3"></i><i class="d" style="--k:4"></i><i class="c" style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i></div>
+<small class="mute">5 of 8 semesters complete. Now in semester 6.</small>
+<p style="margin:18px 0 0;color:var(--mute)">Active member of the college volleyball club: teamwork, coordination and organisation.</p></article>
+<ol class="tl">
+<li><small>Now</small><h3>Freelance graphic designer</h3><p>Posters, logos and social media graphics for clients, delivered remotely. I also design part-time at Colorvision, my family’s shop in Kanjirappally.</p></li>
+<li><small>2022 to 2024</small><h3>Higher Secondary, Computer Science</h3><p>St. John the Baptist HSS, Nedukkunnam.</p></li>
+<li><small>2021 to 2022</small><h3>SSLC</h3><p>CCM HSS, Karikkattoor.</p></li>
+</ol>
+</div>
+</section>
 
-
-
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- End Services Section -->
-    
-   
-    <!-- ======= Work Section ======= -->
-    <section id="work" class="testimonials paralax-mf bg-secondary">
-      <div class="overlay-mf bg-dark"></div>
-      <div class="container-fluid ">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="title-box text-center">
-              <h3 class="title-a text-white">
-                Work
-              </h3>
-              
-              <div class="line-mf bg-white"></div>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-            <div class="col-md-4">
-              <div class="card" style="height: 88%;">
-                <img src="assets/img/myportfilo.jpg" class="card-img-top" alt="..." >
-                <div class="card-body">
-                  <h5 class="card-title">My protfolio</h5>
-                  <p class="card-text">My portfolio website showcases my skills as a web designer and developer with a collection of projects, blog and social media links.</p>
-                </div>
-              </div>
-              <div class="d-grid gap-2 pt-2 pb-3"><a href="index.html" class=" work-viewmore btn btn-light">View page</a></div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="card" style="height: 88%">
-                <img src="assets/img/work2.jpg" class="card-img-top" alt="...">
-                <div class="card-body">
-                  <h5 class="card-title">Colorvision</h5>
-                  <p class="card-text">I am currently engaged in a project that may not be completed until after my upcoming exam. 
-                    Thank you for your understanding and patience as I work to fulfill my commitments and responsibilities.</p>
-                </div>
-              </div>
-              <div class="d-grid gap-2 pt-2 pb-3"><a href="coming.html" class="work-viewmore btn btn-light">View page</a></div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="card" style="height: 88%">
-                <img src="assets/img/work3.jpg" class="card-img-top" alt="..." >
-                <div class="card-body">
-                  <h5 class="card-title">Gloria Travel Hub</h5>
-                  <p class="card-text">I am currently engaged in a project that may not be completed until after my upcoming exam. 
-                    Thank you for your understanding and patience as I work to fulfill my commitments and responsibilities.</p>
-                </div>
-              </div>
-              <div class="d-grid gap-2 pt-2 pb-3"><a href="coming.html" class="work-viewmore btn btn-light">View page</a></div>
-            </div
-        </div>
-      </div>
-     </section><!-- End Services Section -->
-    </div> <!-- End Testimonials Section --> 
-          
-          
-     <!-- ======= Contact Section ======= -->
-    <section id="track" class="paralax-mf footer-paralax bg-image sect-mt4 route">
-      <div class="overlay-mf bg-dark"></div>
-      <div class="container-fluid">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="contact-mf">
-              <div id="contact" class="box-shadow-full">
-                <div class="row">
-                  <div class="col-md-6">
-                    <div class="title-box-2">
-                      <h5 class="title-left">
-                        Map Location
-                      </h5>
-                      <div class="pt-4">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d89023.71337725222!2d76.74304936042773!3d9.566841545192114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1677162093826!5m2!1sen!2sin" width="100%" height="370" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                      </div>
-                    </div>
-                    <div>
-                      
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="title-box-2 pt-4 pt-md-0">
-                      <h5 class="title-left">
-                        Get in Touch
-                      </h5>
-                    </div>
-                    <div class="more-info">
-                      <p class="lead">
-                        If you have any questions or would like to discuss your project, please don't hesitate to get in touch with me via email or phone. 
-                        I'm always happy to hear from new clients and discuss how I can help bring your ideas to life.
-                      </p>
-                      <div class="pt-3">
-                        <ul class="list-ico">
-                          <li><span class="bi bi-geo-alt"></span> Kottayam, Kerala, India</li>
-                          <li><span class="bi bi-phone"></span>+91 8089868938</li>
-                          <li><span class="bi bi-envelope"></span> afintsony@gmail.com</li>
-                        </ul>
-                      </div>
-                    </div>
-                    <div class="socials pt-5">
-                      <ul>
-                        <li><a href="tel:+918089868938"><span class="ico-circle"><i class="bi bi-telephone"></i></span></a></li> 
-                        <li><a href="https://wa.me/918089868938"><span class="ico-circle"><i class="bi bi-whatsapp"></i></span></a></li>
-                        <li><a href="https://www.instagram.com/afin_qwert/"><span class="ico-circle"><i class="bi bi-instagram"></i></span></a></li>
-                        <li><a href="www.linkedin.com/in/afintsony"><span class="ico-circle"><i class="fa-brands fa-linkedin-in"></i></span></a></li>
-                        <li><a href="afintsony.github.io"><span class="ico-circle"><i class="bi bi-globe2"></i></span></a></li>
-                        </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- End Contact Section -->
-          
-    <!-- ======= Footer ======= -->
-  <footer class="bg-dark">
-    <div class="container ">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="copyright-box ">
-            <p class="copyright">&copy; Copyright <strong>afin_qwert</strong>. All Rights Reserved</p>
-            <div class="credits">
-             
-              Designed by <a href="index.html">Afin T Sony</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer><!-- End  Footer -->
-
-  <div id="preloader "></div>
-    <a href="https://wa.me/918089868938" class="back-to-top d-flex align-items-center justify-content-center bg-success"><i class="bi bi-whatsapp "></i></a>
-
-
-
-  
-  </main><!-- End #main -->
-
-    </div>
-    
-
-    <script src="assets/vendor/typed.js/typed.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js">
-    </script>
-    <script>
-        if ($(".text-slider").length == 1) {
-            var typed_strings = $(".text-slider-items").text();
-            var typed = new Typed(".text-slider", {
-                strings: typed_strings.split(", "),
-                typeSpeed: 80,
-                loop: true,
-                backDelay: 1300,
-                backSpeed: 50,
-            });
-        }
-    </script>
-    
-    
-    <!-- Template Main JS File -->
-    <script src="assets/js/main.js">
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
-    
-     <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
-  <script src="https://kit.fontawesome.com/f6b1fc94d8.js" crossorigin="anonymous"></script>
-    
-  <!-- Template Main JS File -->
-
+<section id="contact">
+<h2>Let’s work together</h2>
+<p class="mute" style="max-width:52ch;margin-bottom:32px">Have a project, an idea or a question? Pick the way you like best.</p>
+<div class="cwrap">
+<div class="cards">
+<a class="cc" href="mailto:afintsony@gmail.com"><span><b>Email</b><small>afintsony@gmail.com</small></span></a>
+<a class="cc" href="tel:+918089868938"><span><b>Call</b><small>+91 80898 68938</small></span></a>
+<a class="cc" href="https://wa.me/918089868938"><span><b>WhatsApp</b><small>Chat with me</small></span></a>
+<a class="cc" href="https://www.linkedin.com/in/afintsony"><span><b>LinkedIn</b><small>Connect with me</small></span></a>
+<a class="cc" href="https://github.com/afintsony"><span><b>GitHub</b><small>See my code</small></span></a>
+<a class="cc" href="https://www.instagram.com/afin_qwert/"><span><b>Instagram</b><small>@afin_qwert</small></span></a>
+<a class="cc" href="https://meet-forti.github.io"><span><b>Forti</b><small>My ideas lab</small></span></a>
+<a class="cc" href="resume.html"><span><b>Resume</b><small>View and download</small></span></a>
+</div>
+<form class="cf" id="cf" action="https://formspree.io/f/xgayoezq" method="POST" novalidate>
+<h3>Send me a message</h3>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+<div class="two"><label>Your name<input id="fn" name="name" autocomplete="name" required></label>
+<label>Your email<input id="fe" name="email" type="email" autocomplete="email" required></label></div>
+<label>What is it about?<select id="ft" name="topic"><option>Internship or job</option><option>Design work</option><option>Website project</option><option>Just saying hi</option></select></label>
+<label>Message<textarea id="fm" name="message" rows="4" required></textarea></label>
+<div class="btns"><button class="btn" type="submit">Send message</button><button class="btn o" type="button" id="fw">Send on WhatsApp</button></div>
+<p class="st" id="fs" role="status"></p>
+</form>
+</div>
+<div style="height:70px"></div>
+</section>
+</main>
+<footer>© 2026 Afin T Sony. Designed and built by me.</footer>
+<script src="script.js"></script>
 </body>
 </html>
